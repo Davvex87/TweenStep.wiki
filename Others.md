@@ -22,6 +22,7 @@ TweenModel(workspace.Model, StepInfo.new(5, "InOutSine"), workspace.Model:GetPiv
 ```lua
 local TweenStep = require(12237401000)
 local StepInfo = TweenStep.StepInfo
+
 local function resizeModel(model, a)
    local base = model:GetPivot().Position
    for _, part in pairs(model:GetDescendants()) do
